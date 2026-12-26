@@ -32,4 +32,4 @@ Seeking opportunities as a Data Analyst or Business Analyst where I can use data
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR-USERNAME
+- GitHub: https://github.com/DataWithShubhamSharma
