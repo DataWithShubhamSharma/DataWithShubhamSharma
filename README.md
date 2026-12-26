@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Shubham Sharma 👋
 
-<!--
-**DataWithShubhamSharma/DataWithShubhamSharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Business Analyst
 
-Here are some ideas to get you started:
+B.Tech Graduate in Artificial Intelligence with 2.2 years of combined experience in Data Analysis and Business Analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming raw data into meaningful insights through data cleaning, analysis, dashboards, and reporting.
+
+## 🛠️ Skills & Tools
+
+- Excel
+- SQL
+- Power BI
+- Python
+- Tableau
+- Data Cleaning & Transformation
+- Dashboard Development
+- Data Visualization
+- Business Analysis
+- Reporting & Insights
+
+## 📂 Projects
+
+- SQL – T20 World Cup Database
+- Python – Mini Projects & Problem Solving
+- Excel – Employee Termination Analysis
+- Excel – Supermarket Sales Analysis
+
+## 🎯 Career Goal
+
+Seeking opportunities as a Data Analyst or Business Analyst where I can use data-driven insights to support business decisions.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/YOUR-USERNAME
